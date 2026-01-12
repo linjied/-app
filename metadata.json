@@ -1,0 +1,8 @@
+{
+  "name": "活着吗 (Are You Alive?)",
+  "description": "A safety-focused daily check-in app designed to ensure well-being. Features include daily streaks, status updates, emergency contacts, and automated inactivity alerts.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
